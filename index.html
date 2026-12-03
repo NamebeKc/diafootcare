@@ -9,9 +9,10 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css">
-<script src="clinic-config.js?v=2" defer></script>
-<script src="site.js?v=2" defer></script>
+<link rel="stylesheet" href="styles.css?v=3">
+<link rel="stylesheet" href="https://assets.calendly.com/assets/external/widget.css">
+<script src="clinic-config.js?v=3" defer></script>
+<script src="site.js?v=3" defer></script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -34,6 +35,7 @@
 <figure class="hero-photo"><img src="assets/consultation.jpg" alt="Illustration of a clinician talking with a patient in a consultation room"><figcaption>Private podiatry in Rochester, Kent</figcaption></figure>
 </div>
 </section>
+<aside id="urgent-foot-care" class="urgent wrap"><strong>Urgent diabetic foot symptoms</strong><p>If you have diabetes and develop a new foot wound, signs of infection, or a hot or swollen foot, seek urgent help from your diabetic foot team, GP or NHS 111. Call 999 if severely unwell.</p></aside>
 <div class="pathways"><div class="wrap pathways-grid">
 <a href="#rochester"><span class="step-icon" aria-hidden="true">✚</span><span><strong>For patients</strong><small>Find the right foot care</small></span></a>
 <a href="#academy"><span class="step-icon" aria-hidden="true">◎</span><span><strong>For clinicians</strong><small>Explore professional training</small></span></a>
@@ -44,16 +46,16 @@
 <p class="eyebrow">PRIVATE PODIATRY · ROCHESTER</p>
 <div class="section-heading"><h2>Find the right foot care</h2><a class="button outline" href="#prices">View prices</a></div>
 <p class="intro">From routine nail care to diabetic foot assessments. If you’re unsure where to start, ask for an initial assessment.</p>
-<aside class="urgent"><strong>Urgent diabetic foot symptoms</strong><p>If you have diabetes and develop a new foot wound, signs of infection, or a hot or swollen foot, seek urgent help from your diabetic foot team, GP or NHS 111. Call 999 if severely unwell.</p></aside>
+
 <div class="services">
-<article><span aria-hidden="true">✚</span><h3>Initial assessment</h3><p>Discuss your concerns, have your feet assessed and agree on next steps.</p></article>
-<article><span aria-hidden="true">✚</span><h3>Diabetic foot assessment</h3><p>Review circulation, sensation and foot risk, with a prevention plan tailored to you.</p></article>
-<article><span aria-hidden="true">✚</span><h3>High-risk foot care</h3><p>Planned monitoring for neuropathy, poor circulation or a history of ulcers.</p></article>
-<article><span aria-hidden="true">✚</span><h3>Nail care</h3><p>Care for thickened, curved or difficult-to-cut toenails.</p></article>
-<article><span aria-hidden="true">✚</span><h3>Corn and callus treatment</h3><p>Skin care with advice on footwear and relieving pressure.</p></article>
-<article><span aria-hidden="true">✚</span><h3>Ingrown nails and nail surgery</h3><p>Assessment and discussion of procedure options, costs and aftercare.</p></article>
-<article><span aria-hidden="true">✚</span><h3>Biomechanical assessment</h3><p>Assessment of foot or ankle pain, walking patterns and footwear.</p></article>
-<article><span aria-hidden="true">✚</span><h3>Verruca care</h3><p>Assessment and discussion of suitable treatment options.</p></article>
+<article><span aria-hidden="true">✚</span><h3>Initial assessment</h3><p>Discuss your concerns, have your feet assessed and agree on next steps.</p><p class="card-fee">£65</p><a class="button outline" href="#appointment" data-service="initial">Book now <span class="sr-only">for Initial assessment</span></a></article>
+<article><span aria-hidden="true">✚</span><h3>Diabetic foot assessment</h3><p>Review circulation, sensation and foot risk, with a prevention plan tailored to you.</p><p class="card-fee">£65</p><a class="button outline" href="#appointment" data-service="diabetic">Book now <span class="sr-only">for Diabetic foot assessment</span></a></article>
+<article><span aria-hidden="true">✚</span><h3>High-risk foot care</h3><p>Planned monitoring for neuropathy, poor circulation or a history of ulcers.</p><p class="card-fee">£65</p><a class="button outline" href="#appointment" data-service="high-risk">Book now <span class="sr-only">for High-risk foot care</span></a></article>
+<article><span aria-hidden="true">✚</span><h3>Nail care</h3><p>Care for thickened, curved or difficult-to-cut toenails.</p><p class="card-fee">£65</p><a class="button outline" href="#appointment" data-service="nail">Book now <span class="sr-only">for Nail care</span></a></article>
+<article><span aria-hidden="true">✚</span><h3>Corn and callus treatment</h3><p>Skin care with advice on footwear and relieving pressure.</p><p class="card-fee">£65</p><a class="button outline" href="#appointment" data-service="corn">Book now <span class="sr-only">for Corn and callus treatment</span></a></article>
+<article><span aria-hidden="true">✚</span><h3>Ingrown nails and nail surgery</h3><p>Assessment and discussion of procedure options, costs and aftercare.</p><p class="card-fee">£495</p><a class="button outline" href="#appointment" data-service="surgery">Book now <span class="sr-only">for Ingrown nails and nail surgery</span></a></article>
+<article><span aria-hidden="true">✚</span><h3>Biomechanical assessment</h3><p>Assessment of foot or ankle pain, walking patterns and footwear.</p><p class="card-fee">£110</p><a class="button outline" href="#appointment" data-service="msk">Book now <span class="sr-only">for Biomechanical assessment</span></a></article>
+<article><span aria-hidden="true">✚</span><h3>Verruca care</h3><p>Assessment and discussion of suitable treatment options.</p><p class="card-fee">From £60</p><a class="button outline" href="#appointment" data-service="verruca">Book now <span class="sr-only">for Verruca care</span></a></article>
 </div>
 <section id="prices" class="home-visit-prices" aria-labelledby="home-visit-heading">
 <div class="price-strip">
@@ -66,23 +68,26 @@
 <div class="routine-price">
 <h3>Routine home visit · £65 for all ages</h3>
 <p>Includes initial podiatry and diabetic foot assessments, routine or extended nail, corn and callus care, high-risk foot care follow-ups, fungal skin and nail treatment, and short reviews.</p>
+<a class="button outline" href="#appointment" data-service="routine">Book a routine visit</a>
 </div>
+<div class="table-scroll" role="region" tabindex="0" aria-label="Specialist service fees">
 <table class="fee-table">
 <caption>Specialist services and additional fees</caption>
-<thead><tr><th scope="col">Service</th><th scope="col">Standard</th><th scope="col">Age 65+</th></tr></thead>
+<thead><tr><th scope="col">Service</th><th scope="col">Standard</th><th scope="col">Age 65+</th><th scope="col">Booking</th></tr></thead>
 <tbody>
-<tr><th scope="row">MSK / biomechanical assessment</th><td>£110</td><td>£110</td></tr>
-<tr><th scope="row">MSK follow-up</th><td>£65</td><td>£65</td></tr>
-<tr><th scope="row">Custom orthotics</th><td>From £410</td><td>From £410</td></tr>
-<tr><th scope="row">MSK assessment and custom orthotics bundle</th><td>From £495</td><td>From £495</td></tr>
-<tr><th scope="row">Simple insoles</th><td>From £69</td><td>From £69</td></tr>
-<tr><th scope="row">Ingrown toenail surgery package</th><td>£495</td><td>£495</td></tr>
-<tr><th scope="row">Verruca treatment options</th><td>From £60</td><td>From £57</td></tr>
-<tr><th scope="row">Private prescription, if clinically indicated</th><td>£25</td><td>£23.75</td></tr>
-<tr><th scope="row">Foot wound management</th><td colspan="2">Price after assessment</td></tr>
+<tr><th scope="row">MSK / biomechanical assessment</th><td>£110</td><td>£110</td><td><a class="button outline" href="#appointment" data-service="msk">Book now <span class="sr-only">for MSK / biomechanical assessment</span></a></td></tr>
+<tr><th scope="row">MSK follow-up</th><td>£65</td><td>£65</td><td><a class="button outline" href="#appointment" data-service="msk-follow">Book now <span class="sr-only">for MSK follow-up</span></a></td></tr>
+<tr><th scope="row">Custom orthotics</th><td>From £410</td><td>From £410</td><td><a class="button outline" href="#appointment" data-service="orthotics">Book now <span class="sr-only">for Custom orthotics</span></a></td></tr>
+<tr><th scope="row">MSK assessment and custom orthotics bundle</th><td>From £495</td><td>From £495</td><td><a class="button outline" href="#appointment" data-service="bundle">Book now <span class="sr-only">for MSK assessment and custom orthotics bundle</span></a></td></tr>
+<tr><th scope="row">Simple insoles</th><td>From £69</td><td>From £69</td><td><a class="button outline" href="#appointment" data-service="insoles">Book now <span class="sr-only">for Simple insoles</span></a></td></tr>
+<tr><th scope="row">Ingrown toenail surgery package</th><td>£495</td><td>£495</td><td><a class="button outline" href="#appointment" data-service="surgery">Book now <span class="sr-only">for Ingrown toenail surgery package</span></a></td></tr>
+<tr><th scope="row">Verruca treatment options</th><td>From £60</td><td>From £57</td><td><a class="button outline" href="#appointment" data-service="verruca">Book now <span class="sr-only">for Verruca treatment options</span></a></td></tr>
+<tr><th scope="row">Private prescription, if clinically indicated</th><td>£25</td><td>£23.75</td><td><a class="button outline" href="#appointment" data-service="prescription">Book now <span class="sr-only">for Private prescription, if clinically indicated</span></a></td></tr>
+<tr><th scope="row">Foot wound management</th><td colspan="2">Price after assessment</td><td><a class="button outline" href="#appointment" data-service="wound">Book now <span class="sr-only">for Foot wound management</span></a></td></tr>
 </tbody>
 </table>
-<p class="virtual-fee"><strong>Virtual consultation · £30</strong></p>
+</div>
+<div class="virtual-fee"><strong>Virtual consultation · £30</strong> <a href="#appointment" class="button outline" data-service="virtual">Book virtual consultation</a></div>
 <ul class="fee-notes">
 <li>Nail surgery includes the initial assessment, aftercare and a private prescription if needed. For other visits, the prescription fee is added to the consultation fee. Pharmacy charges are separate.</li>
 <li>Insoles and orthotics are priced separately unless included in the selected bundle. The MSK assessment and custom orthotics bundle saves £25 on the separate starting prices.</li>
@@ -90,34 +95,47 @@
 </section>
 </div>
 </section>
-<section class="section conversion" aria-label="Bookings and payments">
-<div class="wrap flow-grid">
-<div id="appointment" class="panel appointment">
-<p class="eyebrow">APPOINTMENTS</p><h2>Book a visit</h2>
-<p>Select one or more home-visit services, or choose a virtual consultation.</p>
-<p>Choose your time in Calendly and pay the £20 deposit to confirm your appointment.</p>
-<form id="booking" method="post">
-<fieldset class="booking-services">
-<legend>Services</legend>
-<label><input type="checkbox" name="service" value="Initial podiatry assessment"> Initial podiatry assessment</label>
-<label><input type="checkbox" name="service" value="Diabetic foot assessment"> Diabetic foot assessment</label>
-<label><input type="checkbox" name="service" value="Routine or extended nail, corn and callus care"> Routine or extended nail, corn and callus care</label>
-<label><input type="checkbox" name="service" value="High-risk foot care follow-up"> High-risk foot care follow-up</label>
-<label><input type="checkbox" name="service" value="Fungal skin and nail treatment"> Fungal skin and nail treatment</label>
-<label><input type="checkbox" name="service" value="Short review"> Short review</label>
-<label><input type="checkbox" name="service" value="MSK / biomechanical assessment"> MSK / biomechanical assessment</label>
-<label><input type="checkbox" name="service" value="MSK follow-up"> MSK follow-up</label>
-<label><input type="checkbox" name="service" value="Ingrown toenail surgery"> Ingrown toenail surgery</label>
-<label><input type="checkbox" name="service" value="Verruca treatment"> Verruca treatment</label>
-<label><input type="checkbox" name="service" value="Foot wound management"> Foot wound management</label>
-<label><input type="checkbox" name="service" value="virtual"> Virtual consultation (£30)</label>
+<section class="section conversion" id="appointment" aria-labelledby="booking-title">
+<div class="wrap">
+<div class="panel appointment">
+<p class="eyebrow">APPOINTMENTS</p><h2 id="booking-title" tabindex="-1">Book a visit</h2>
+<p>Arthur Okoye · HCPC-registered, UK-trained prescribing podiatrist</p>
+<p><a href="#urgent-foot-care">Urgent diabetic foot symptoms? Get urgent help.</a></p>
+<div id="booking" hidden>
+<div class="booking-choices">
+<fieldset>
+<legend>1. Choose visit type</legend>
+<label class="visit-option"><input type="radio" name="visit" value="home" checked><span><strong>Medway home visit</strong><small>Routine care £65 · Specialist fees vary<br>From 4 January 2027. Visits take place at your address in Medway.</small></span></label>
+<label class="visit-option"><input type="radio" name="visit" value="virtual"><span><strong>Virtual consultation · £30</strong><small>Video assessment and advice</small></span></label>
 </fieldset>
-<button class="button primary" type="submit" disabled>Continue to Calendly</button>
-<noscript><p>Enable JavaScript to book online, or <a href="mailto:info@diafootcare.com">email DiaFootCare</a>.</p></noscript>
-</form>
-<p id="booking-status" role="status"></p>
-<p><a href="mailto:info@diafootcare.com?subject=Appointment%20enquiry">Need help booking? Email us</a></p>
+<div>
+<h3>2. Select care needed</h3>
+<label for="care-choice">Service</label>
+<select id="care-choice"></select>
+<p id="care-help">Unsure where to start? Choose an initial podiatry assessment.</p>
+<label id="routine-label" for="routine-reason">Routine visit reason (optional)</label>
+<select id="routine-reason"></select>
 </div>
+</div>
+<h3 id="schedule-heading">3. Pick a time and pay the deposit</h3>
+<div class="booking-summary" aria-live="polite">
+<p><strong>Selected service</strong><span id="booking-service"></span></p>
+<p><strong>Total fee</strong><span id="booking-fee"></span></p>
+<p><strong>Due at booking</strong><span id="booking-deposit"></span></p>
+</div>
+<p>The £20 deposit is paid through Stripe in Calendly. Any remaining balance is due at the appointment. See your confirmation for rescheduling details.</p>
+<button class="button primary" id="show-calendar" type="button">Show available dates</button>
+<div id="calendar" role="region" aria-labelledby="schedule-heading" hidden></div>
+<p id="calendar-status" role="status"></p>
+<p><a id="open-calendly" href="https://calendly.com/arthur-okoye-diafootcare/30min">Open Calendly in its own page</a></p>
+</div>
+<noscript><p>Enable JavaScript for guided booking, or <a href="mailto:info@diafootcare.com">email DiaFootCare</a>.</p></noscript>
+<p><a href="mailto:info@diafootcare.com?subject=Appointment%20enquiry">Check Medway coverage or get booking help by email</a></p>
+</div>
+</div>
+</section>
+<section class="section" aria-label="Existing payments and contact">
+<div class="wrap">
 <div class="side-panels">
 <div id="payment" class="panel"><p class="eyebrow">PAYMENTS</p><h2>Pay for an existing booking</h2>
 <p>Use this link if the team has asked you to make a payment for an existing booking. Pay new appointment deposits in Calendly when you choose a time.</p>
@@ -136,6 +154,10 @@
 <div><p>Explore short masterclasses, intensive programmes and customised training in foot assessment, wound care and service development.</p><a class="button outline" href="mailto:info@diafootcare.com?subject=Training%20enquiry">Enquire about training</a></div>
 </div></section>
 </main>
+<nav class="mobile-booking" aria-label="Quick booking">
+<a class="button primary" href="#appointment" data-service="routine">Home visit · £65 routine</a>
+<a class="button outline" href="#appointment" data-service="virtual">Virtual · £30</a>
+</nav>
 <footer><div class="wrap foot"><a href="#" class="brand"><img src="assets/brand.png" alt=""><span>Dia<span>Foot</span>Care</span></a><a href="mailto:info@diafootcare.com">info@diafootcare.com</a><small>© DiaFootCare</small></div></footer>
 </body>
 </html>
