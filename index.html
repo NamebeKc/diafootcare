@@ -83,6 +83,7 @@
 <tr><th scope="row">Foot wound management</th><td colspan="2">Price after assessment</td></tr>
 </tbody>
 </table>
+<p class="virtual-fee"><strong>Virtual consultation · £30</strong></p>
 <ul class="fee-notes">
 <li>Nail surgery includes the initial assessment, aftercare and a private prescription if needed. For other visits, the prescription fee is added to the consultation fee. Pharmacy charges are separate.</li>
 <li>Insoles and orthotics are priced separately unless included in the selected bundle. The MSK assessment and custom orthotics bundle saves £25 on the separate starting prices.</li>
@@ -94,18 +95,33 @@
 <div class="wrap flow-grid">
 <div id="appointment" class="panel appointment">
 <p class="eyebrow">APPOINTMENTS</p><h2>Book a visit</h2>
-<p id="book-copy">Send your name and preferred contact details so our team can help arrange an appointment.</p>
-<a id="live-booking" class="button primary" hidden>Open online booking</a>
+<p>Select one or more services and send an enquiry so our team can help arrange your visit.</p>
+<p>A £20 deposit is required per appointment. The team will provide payment and scheduling instructions.</p>
 <form id="enquiry" action="mailto:info@diafootcare.com" method="get">
+<fieldset class="booking-services">
+<legend>Services</legend>
+<label><input type="checkbox" name="service" value="Initial podiatry assessment"> Initial podiatry assessment</label>
+<label><input type="checkbox" name="service" value="Diabetic foot assessment"> Diabetic foot assessment</label>
+<label><input type="checkbox" name="service" value="Routine or extended nail, corn and callus care"> Routine or extended nail, corn and callus care</label>
+<label><input type="checkbox" name="service" value="High-risk foot care follow-up"> High-risk foot care follow-up</label>
+<label><input type="checkbox" name="service" value="Fungal skin and nail treatment"> Fungal skin and nail treatment</label>
+<label><input type="checkbox" name="service" value="Short review"> Short review</label>
+<label><input type="checkbox" name="service" value="MSK / biomechanical assessment"> MSK / biomechanical assessment</label>
+<label><input type="checkbox" name="service" value="MSK follow-up"> MSK follow-up</label>
+<label><input type="checkbox" name="service" value="Ingrown toenail surgery"> Ingrown toenail surgery</label>
+<label><input type="checkbox" name="service" value="Verruca treatment"> Verruca treatment</label>
+<label><input type="checkbox" name="service" value="Foot wound management"> Foot wound management</label>
+<label><input type="checkbox" name="service" value="Virtual consultation (£30)"> Virtual consultation (£30)</label>
+</fieldset>
 <label for="name">Full name</label><input id="name" name="name" required maxlength="100" autocomplete="name">
 <label for="contact-detail">Email or phone number</label><input id="contact-detail" name="contact" required maxlength="120">
-<small>Use this form for contact details only. Keep medical information and photos for your consultation.</small>
+<small>Include only your service choices and contact details. Keep medical information and photos for your consultation.</small>
 <button class="button primary" type="submit">Open email enquiry</button>
 </form>
 <p id="booking-status" role="status"></p>
 </div>
 <div class="side-panels">
-<div id="payment" class="panel"><p class="eyebrow">PAYMENTS</p><h2>Pay for your visit</h2><p id="payment-copy">Contact the team with your booking reference to request a payment link.</p>
+<div id="payment" class="panel"><p class="eyebrow">PAYMENTS</p><h2>Pay for an existing booking</h2><p id="payment-copy">Contact the team with your booking reference to request a payment link.</p>
 <div class="actions"><a id="stripe" class="button primary" hidden>Pay in GBP</a><a id="paystack" class="button primary" hidden>Pay in NGN</a><a id="payment-fallback" class="button outline" href="mailto:info@diafootcare.com?subject=Appointment%20payment%20link">Request a payment link</a></div></div>
 <div id="contact" class="panel contact"><p class="eyebrow">CONTACT</p><h2>Talk to our team</h2><p id="contact-copy">Ask about appointments, fees or speaking with a consultant.</p>
 <a id="whatsapp" class="button primary" hidden>Chat on WhatsApp</a><a class="button outline" href="mailto:info@diafootcare.com">Email DiaFootCare</a></div>

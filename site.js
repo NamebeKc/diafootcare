@@ -13,9 +13,6 @@ const link = (id, value) => {
 
 const enquiry = document.getElementById('enquiry');
 const bookingStatus = document.getElementById('booking-status');
-if (link('live-booking', config.bookingUrl)) {
-  document.getElementById('book-copy').textContent = 'Use our online scheduler to choose a visit. You can also send the team an enquiry below.';
-}
 const stripe = link('stripe', config.stripeUrl);
 const paystack = link('paystack', config.paystackUrl);
 if (stripe || paystack) {
@@ -28,13 +25,19 @@ if (/^[1-9][0-9]{7,14}$/.test(config.whatsappNumber)) {
 
 enquiry.addEventListener('submit', (event) => {
   event.preventDefault();
+  const services = new FormData(enquiry).getAll('service');
+  if (!services.length) {
+    bookingStatus.textContent = 'Choose at least one service.';
+    enquiry.querySelector('[name="service"]').focus();
+    return;
+  }
   const name = document.getElementById('name').value.trim();
   const contact = document.getElementById('contact-detail').value.trim();
   if (!name || !contact) {
     bookingStatus.textContent = 'Enter your name and an email address or phone number.';
     return;
   }
-  const body = encodeURIComponent('Hello DiaFootCare,\n\nI would like to enquire about an appointment.\n\nName: ' + name + '\nPreferred contact: ' + contact);
+  const body = encodeURIComponent('Hello DiaFootCare,\n\nI would like to enquire about an appointment.\n\nName: ' + name + '\nPreferred contact: ' + contact + '\nServices: ' + services.join('; '));
   window.location.href = 'mailto:info@diafootcare.com?subject=Appointment%20enquiry&body=' + body;
   bookingStatus.textContent = 'Send the draft from your email app. If it doesn’t open, email info@diafootcare.com directly.';
 });

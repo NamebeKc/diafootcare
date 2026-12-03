@@ -101,3 +101,9 @@ footer{background:var(--navy);color:#fff}
   .fee-table th, .fee-table td { padding: 8px 5px; font-size: .875rem; }
   .fee-table td[colspan] { white-space: normal; }
 }
+
+.booking-services { margin: 8px 0 16px; padding: 12px; border: 1px solid var(--border); border-radius: 8px; min-width: 0; }
+.booking-services legend { font-weight: 700; padding: 0 4px; }
+.booking-services label { display: flex; gap: 9px; align-items: baseline; font-weight: 500; padding: 4px 0; cursor: pointer; }
+.booking-services input { width: auto; flex: none; accent-color: var(--blue); }
+.virtual-fee { margin: 14px 0; }
