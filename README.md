@@ -22,3 +22,8 @@ After adding a custom short-answer question for the selected care, set
 `careQuestion` to its answer key (for example, `'a1'` for the first custom
 question). Confirm its position in Calendly first so the selection does not
 fill an unrelated question. The inline widget uses that setting for prefill.
+
+## Foot care blog
+
+See the [blog editorial guide](editorial/README.md) for the keyword research,
+staff email submissions and publishing instructions.
