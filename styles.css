@@ -165,3 +165,17 @@ footer{background:var(--navy);color:#fff}
   }
   body { padding-bottom: calc(76px + env(safe-area-inset-bottom)); }
 }
+
+.about .split p { margin-top: 10px; }
+.info-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; margin: 24px 0; }
+.training-formats { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.format-length { color: var(--blue); font-weight: 800; }
+.training-topics { gap: 26px; }
+.training-topics dt { font-weight: 800; }
+.training-topics dd { margin: 0 0 10px; color: var(--muted); }
+.training-topics ul { padding-inline-start: 1.25rem; color: var(--muted); }
+.training-topics li + li { margin-top: 7px; }
+.guidelines { margin-bottom: 18px; }
+@media (max-width: 720px) {
+  .info-grid, .training-formats { grid-template-columns: 1fr; }
+}
