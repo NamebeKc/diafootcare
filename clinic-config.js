@@ -2,7 +2,7 @@
 // below when the clinic publishes dedicated Stripe-enabled specialist events.
 const homeVisitUrl = 'https://calendly.com/arthur-okoye-diafootcare/30min';
 const virtualVisitUrl = 'https://calendly.com/arthur-okoye-diafootcare/virtual-podiatry-consultation';
-const homeService = { visit: 'home', calendlyUrl: homeVisitUrl, price: '£65', depositAmount: 20, duration: '30-minute booking slot', careQuestion: null };
+const homeService = { visit: 'home', calendlyUrl: homeVisitUrl, price: '£65', depositAmount: 20, duration: '30-minute booking slot', careQuestion: 'a1' };
 
 window.SERVICE_CONFIG = {
   routine: { ...homeService, label: 'Routine home visit' },
