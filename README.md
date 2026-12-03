@@ -6,15 +6,10 @@ Public website for [diafootcare.com](https://diafootcare.com), prepared for Host
 
 Run `python -m http.server 8000` from the repository root and open `http://localhost:8000`.
 
-## Booking, checkout and WhatsApp
+## Booking and checkout
 
-| Setting in `clinic-config.js` | Value |
-| --- | --- |
-| `bookingUrl` | Public appointment scheduler URL |
-| `stripeUrl` | Stripe Payment Link for GBP |
-| `paystackUrl` | Paystack Payment Page URL for NGN |
-| `whatsappNumber` | Consultant number with country code, digits only |
-
-Until these values are set, visitors can use the clinic’s email to enquire about a visit or request a payment link. Use public URLs and keep payment API keys in the provider dashboards.
+Set the public home-visit and virtual appointment URLs in `clinic-config.js`.
+Calendly collects the appointment deposit and sends the booking confirmation.
+The existing-booking Stripe payment link is in `index.html`.
 
 See [Hostinger installation instructions](HOSTINGER.txt) for staging and launch checks.
