@@ -95,9 +95,9 @@
 <div class="wrap flow-grid">
 <div id="appointment" class="panel appointment">
 <p class="eyebrow">APPOINTMENTS</p><h2>Book a visit</h2>
-<p>Select one or more services and send an enquiry so our team can help arrange your visit.</p>
-<p>A £20 deposit is required per appointment. The team will provide payment and scheduling instructions.</p>
-<form id="enquiry" action="mailto:info@diafootcare.com" method="get">
+<p>Select one or more home-visit services, or choose a virtual consultation.</p>
+<p>Choose your time in Calendly and pay the £20 deposit to confirm your appointment.</p>
+<form id="booking" method="post">
 <fieldset class="booking-services">
 <legend>Services</legend>
 <label><input type="checkbox" name="service" value="Initial podiatry assessment"> Initial podiatry assessment</label>
@@ -111,14 +111,13 @@
 <label><input type="checkbox" name="service" value="Ingrown toenail surgery"> Ingrown toenail surgery</label>
 <label><input type="checkbox" name="service" value="Verruca treatment"> Verruca treatment</label>
 <label><input type="checkbox" name="service" value="Foot wound management"> Foot wound management</label>
-<label><input type="checkbox" name="service" value="Virtual consultation (£30)"> Virtual consultation (£30)</label>
+<label><input type="checkbox" name="service" value="virtual"> Virtual consultation (£30)</label>
 </fieldset>
-<label for="name">Full name</label><input id="name" name="name" required maxlength="100" autocomplete="name">
-<label for="contact-detail">Email or phone number</label><input id="contact-detail" name="contact" required maxlength="120">
-<small>Include only your service choices and contact details. Keep medical information and photos for your consultation.</small>
-<button class="button primary" type="submit">Open email enquiry</button>
+<button class="button primary" type="submit" disabled>Continue to Calendly</button>
+<noscript><p>Enable JavaScript to book online, or <a href="mailto:info@diafootcare.com">email DiaFootCare</a>.</p></noscript>
 </form>
 <p id="booking-status" role="status"></p>
+<p><a href="mailto:info@diafootcare.com?subject=Appointment%20enquiry">Need help booking? Email us</a></p>
 </div>
 <div class="side-panels">
 <div id="payment" class="panel"><p class="eyebrow">PAYMENTS</p><h2>Pay for an existing booking</h2><p id="payment-copy">Contact the team with your booking reference to request a payment link.</p>

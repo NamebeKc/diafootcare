@@ -11,7 +11,7 @@ const link = (id, value) => {
   return true;
 };
 
-const enquiry = document.getElementById('enquiry');
+const booking = document.getElementById('booking');
 const bookingStatus = document.getElementById('booking-status');
 const stripe = link('stripe', config.stripeUrl);
 const paystack = link('paystack', config.paystackUrl);
@@ -23,21 +23,26 @@ if (/^[1-9][0-9]{7,14}$/.test(config.whatsappNumber)) {
   link('whatsapp', 'https://wa.me/' + config.whatsappNumber + '?text=' + message);
 }
 
-enquiry.addEventListener('submit', (event) => {
+booking.addEventListener('submit', (event) => {
   event.preventDefault();
-  const services = new FormData(enquiry).getAll('service');
+  const services = new FormData(booking).getAll('service');
   if (!services.length) {
     bookingStatus.textContent = 'Choose at least one service.';
-    enquiry.querySelector('[name="service"]').focus();
+    booking.querySelector('[name="service"]').focus();
     return;
   }
-  const name = document.getElementById('name').value.trim();
-  const contact = document.getElementById('contact-detail').value.trim();
-  if (!name || !contact) {
-    bookingStatus.textContent = 'Enter your name and an email address or phone number.';
+
+  const virtual = services.includes('virtual');
+  if (virtual && services.length > 1) {
+    bookingStatus.textContent = 'Book home visits and virtual consultations separately. Uncheck one appointment type to continue.';
     return;
   }
-  const body = encodeURIComponent('Hello DiaFootCare,\n\nI would like to enquire about an appointment.\n\nName: ' + name + '\nPreferred contact: ' + contact + '\nServices: ' + services.join('; '));
-  window.location.href = 'mailto:info@diafootcare.com?subject=Appointment%20enquiry&body=' + body;
-  bookingStatus.textContent = 'Send the draft from your email app. If it doesn’t open, email info@diafootcare.com directly.';
+
+  const schedulingUrl = virtual ? config.virtualVisitUrl : config.homeVisitUrl;
+  if (!schedulingUrl) {
+    bookingStatus.textContent = 'Online scheduling is unavailable for this appointment. Please email DiaFootCare for help.';
+    return;
+  }
+  window.location.assign(schedulingUrl);
 });
+booking.querySelector('button[type="submit"]').disabled = false;
