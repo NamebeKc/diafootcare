@@ -11,3 +11,11 @@ DiaFootCare website installation
 
 The hero photograph is an illustrative AI-generated image. The logo artwork
 comes from the current DiaFootCare website.
+
+Agent discovery endpoints require PHP 8 and Apache-compatible rewrite rules.
+Upload .htaccess and .well-known/ with the site. Test GET / with
+Accept: text/html and Accept: text/markdown, check the Link and Vary headers,
+and verify that an MCP initialize request succeeds on POST /mcp. The
+hostingersite.com hostname continues to receive a noindex header. The
+production domain and sitemap should serve the upgraded project before
+requesting indexing.

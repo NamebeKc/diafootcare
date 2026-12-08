@@ -8,3 +8,8 @@
 
 # Editorial source and build tooling are never web content.
 RedirectMatch 404 ^/editorial(?:/|$)
+
+AddType text/markdown .md
+RewriteEngine On
+RewriteRule ^$ homepage.php [END]
+RewriteRule ^mcp/?$ mcp.php [END]

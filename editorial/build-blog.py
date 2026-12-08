@@ -1,8 +1,10 @@
 """Generate static blog pages and the production sitemap. Run from repository root."""
 
+from datetime import date
 from html import escape as h
 import json
 from pathlib import Path
+from subprocess import run
 from xml.sax.saxutils import escape as xml
 
 DOMAIN = "https://diafootcare.com"
@@ -127,13 +129,31 @@ def index_page(articles):
     Path("blog/index.html").write_text(markup(title, summary, "/blog/", body, schema))
 
 
+def sitemap_entry(route):
+    page = Path(route.strip("/")) / "index.html"
+    changes = run(
+        ["git", "status", "--porcelain", "--untracked-files=all", "--", str(page)],
+        check=True, capture_output=True, text=True,
+    ).stdout
+    if changes:
+        modified = date.today().isoformat()
+    else:
+        modified = run(
+            ["git", "log", "-1", "--format=%cs", "--", str(page)],
+            check=True, capture_output=True, text=True,
+        ).stdout.strip()
+    lastmod = f"<lastmod>{modified}</lastmod>" if modified else ""
+    return f"  <url><loc>{xml(DOMAIN + route)}</loc>{lastmod}</url>"
+
+
 def main():
     articles = read_articles()
     for slug, article in articles.items():
         article_page(slug, article, articles)
     index_page(articles)
-    routes = ["/", "/blog/"] + [f"/blog/{slug}/" for slug in articles]
-    urls = "\n".join(f"  <url><loc>{xml(DOMAIN + route)}</loc></url>" for route in routes)
+    routes = ["/", "/about/", "/contact/", "/terms/", "/blog/"]
+    routes.extend(f"/blog/{slug}/" for slug in articles)
+    urls = "\n".join(sitemap_entry(route) for route in routes)
     Path("sitemap.xml").write_text(f'<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n{urls}\n</urlset>\n')
 
 

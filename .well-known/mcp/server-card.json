@@ -1,0 +1,35 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/mcp-server-card/v1.json",
+  "version": "1.0",
+  "protocolVersion": "2025-06-18",
+  "serverInfo": {
+    "name": "diafootcare",
+    "title": "DiaFootCare Public Information",
+    "version": "1.0.0"
+  },
+  "description": "Read public DiaFootCare information and find services, prices and booking links.",
+  "transport": {
+    "type": "streamable-http",
+    "endpoint": "/mcp"
+  },
+  "authentication": {
+    "required": false
+  },
+  "capabilities": {
+    "resources": {}
+  },
+  "resources": [
+    {
+      "uri": "https://diafootcare.com/home.md",
+      "name": "clinic-overview",
+      "title": "DiaFootCare overview",
+      "mimeType": "text/markdown"
+    },
+    {
+      "uri": "https://diafootcare.com/llms.txt",
+      "name": "site-directory",
+      "title": "DiaFootCare site directory",
+      "mimeType": "text/plain"
+    }
+  ]
+}

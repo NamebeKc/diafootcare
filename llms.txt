@@ -1,0 +1,25 @@
+# DiaFootCare
+
+> Private podiatry home visits in Medway, Kent, virtual consultations, and diabetic foot care training for healthcare teams.
+
+## Core pages
+
+- [Homepage as Markdown](https://diafootcare.com/home.md): Overview, urgent care guidance, fees and booking links.
+- [About](https://diafootcare.com/about/): Clinic and founder information.
+- [Contact](https://diafootcare.com/contact/): Clinic email and urgent care guidance.
+- [Website terms](https://diafootcare.com/terms/): Use of website information and booking details.
+- [Podiatry services](https://diafootcare.com/#services): Routine and specialist services.
+- [Medway home-visit fees](https://diafootcare.com/#prices): Rates and inclusions.
+- [Book a visit](https://diafootcare.com/#appointment): Choose a service and confirm through Calendly with a £20 deposit.
+- [Training](https://diafootcare.com/#academy): Training formats and specialist topics.
+
+## Foot care guides
+
+- [Foot care blog](https://diafootcare.com/blog/): Guides on diabetic foot care and routine podiatry.
+- [Diabetic foot assessment](https://diafootcare.com/blog/diabetic-foot-assessment/): What to expect from screening and follow-up.
+- [Diabetic foot ulcer symptoms](https://diafootcare.com/blog/diabetic-foot-ulcer/): Warning signs and when to seek urgent help.
+
+## Machine-readable resources
+
+- [Sitemap](https://diafootcare.com/sitemap.xml)
+- [MCP server card](https://diafootcare.com/.well-known/mcp/server-card.json): Read-only access to public clinic information.

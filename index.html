@@ -14,13 +14,113 @@
 <link rel="stylesheet" href="https://assets.calendly.com/assets/external/widget.css">
 <script src="clinic-config.js?v=4" defer></script>
 <script src="site.js?v=3" defer></script>
+<link rel="alternate" type="text/markdown" href="/home.md">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://diafootcare.com/#organization",
+      "name": "DiaFootCare",
+      "url": "https://diafootcare.com/",
+      "logo": "https://diafootcare.com/assets/logo.png",
+      "email": "info@diafootcare.com",
+      "description": "Private podiatry home visits in Medway, Kent, virtual consultations and professional diabetic foot care training.",
+      "areaServed": {
+        "@type": "AdministrativeArea",
+        "name": "Medway, Kent"
+      },
+      "founder": {
+        "@id": "https://diafootcare.com/#arthur-okoye"
+      },
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "contactType": "general enquiries",
+        "email": "info@diafootcare.com",
+        "availableLanguage": "English"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://diafootcare.com/#arthur-okoye",
+      "name": "Arthur Okoye",
+      "jobTitle": "Podiatrist",
+      "sameAs": [
+        "https://calendly.com/arthur-okoye-diafootcare"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://diafootcare.com/#website",
+      "url": "https://diafootcare.com/",
+      "name": "DiaFootCare",
+      "publisher": {
+        "@id": "https://diafootcare.com/#organization"
+      },
+      "inLanguage": "en-GB"
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://diafootcare.com/#webpage",
+      "url": "https://diafootcare.com/",
+      "name": "Medway home-visit podiatry and diabetic foot care",
+      "isPartOf": {
+        "@id": "https://diafootcare.com/#website"
+      },
+      "about": {
+        "@id": "https://diafootcare.com/#organization"
+      }
+    },
+    {
+      "@type": "Service",
+      "@id": "https://diafootcare.com/#home-podiatry",
+      "name": "Routine podiatry home visit",
+      "serviceType": "Podiatry",
+      "provider": {
+        "@id": "https://diafootcare.com/#organization"
+      },
+      "areaServed": "Medway, Kent",
+      "url": "https://diafootcare.com/#prices",
+      "offers": {
+        "@type": "Offer",
+        "price": "65.00",
+        "priceCurrency": "GBP"
+      }
+    },
+    {
+      "@type": "Service",
+      "@id": "https://diafootcare.com/#virtual-podiatry",
+      "name": "Virtual podiatry consultation",
+      "provider": {
+        "@id": "https://diafootcare.com/#organization"
+      },
+      "url": "https://diafootcare.com/#appointment",
+      "offers": {
+        "@type": "Offer",
+        "price": "30.00",
+        "priceCurrency": "GBP"
+      }
+    },
+    {
+      "@type": "Blog",
+      "@id": "https://diafootcare.com/blog/#blog",
+      "name": "Foot care blog",
+      "url": "https://diafootcare.com/blog/",
+      "publisher": {
+        "@id": "https://diafootcare.com/#organization"
+      }
+    }
+  ]
+}
+</script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
 <header class="head">
 <div class="wrap nav">
 <a href="#" class="brand" aria-label="DiaFootCare home"><img src="assets/brand.png" alt=""><span>Dia<span>Foot</span>Care<small>PRIORITISING FOOT HEALTH</small></span></a>
-<nav aria-label="Main navigation"><a href="#about">About</a><a href="#services">Services</a><a href="#rochester">UK Podiatry</a><a href="#academy">Training</a><a href="/blog/">Blog</a></nav>
+<nav aria-label="Main navigation"><a href="/about/">About</a><a href="#services">Services</a><a href="#rochester">UK Podiatry</a><a href="#academy">Training</a><a href="/blog/">Blog</a></nav>
 <a class="button primary" href="#appointment">Book an appointment</a>
 </div>
 </header>
@@ -216,6 +316,6 @@
 <a class="button primary" href="#appointment" data-service="routine">Home visit · £65 routine</a>
 <a class="button outline" href="#appointment" data-service="virtual">Virtual · £30</a>
 </nav>
-<footer><div class="wrap foot"><a href="#" class="brand"><img src="assets/brand.png" alt=""><span>Dia<span>Foot</span>Care</span></a><a href="mailto:info@diafootcare.com">info@diafootcare.com</a><small>© DiaFootCare</small></div></footer>
+<footer><div class="wrap foot"><a href="#" class="brand"><img src="assets/brand.png" alt=""><span>Dia<span>Foot</span>Care</span></a><a href="mailto:info@diafootcare.com">info@diafootcare.com</a><nav class="actions" aria-label="Company information"><a href="/about/">About</a><a href="/contact/">Contact</a><a href="/terms/">Website terms</a></nav><small>© DiaFootCare</small></div></footer>
 </body>
 </html>

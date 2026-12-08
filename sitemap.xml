@@ -1,15 +1,18 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://diafootcare.com/</loc></url>
-  <url><loc>https://diafootcare.com/blog/</loc></url>
-  <url><loc>https://diafootcare.com/blog/diabetic-foot-care/</loc></url>
-  <url><loc>https://diafootcare.com/blog/diabetic-foot-assessment/</loc></url>
-  <url><loc>https://diafootcare.com/blog/diabetic-foot-ulcer/</loc></url>
-  <url><loc>https://diafootcare.com/blog/diabetic-neuropathy-feet/</loc></url>
-  <url><loc>https://diafootcare.com/blog/diabetic-footwear/</loc></url>
-  <url><loc>https://diafootcare.com/blog/ingrown-toenail/</loc></url>
-  <url><loc>https://diafootcare.com/blog/fungal-toenails/</loc></url>
-  <url><loc>https://diafootcare.com/blog/corns-and-calluses/</loc></url>
-  <url><loc>https://diafootcare.com/blog/heel-pain-plantar-fasciitis/</loc></url>
-  <url><loc>https://diafootcare.com/blog/podiatrist-home-visit-medway/</loc></url>
+  <url><loc>https://diafootcare.com/</loc><lastmod>2026-12-08</lastmod></url>
+  <url><loc>https://diafootcare.com/about/</loc><lastmod>2026-12-08</lastmod></url>
+  <url><loc>https://diafootcare.com/contact/</loc><lastmod>2026-12-08</lastmod></url>
+  <url><loc>https://diafootcare.com/terms/</loc><lastmod>2026-12-08</lastmod></url>
+  <url><loc>https://diafootcare.com/blog/</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://diafootcare.com/blog/diabetic-foot-care/</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://diafootcare.com/blog/diabetic-foot-assessment/</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://diafootcare.com/blog/diabetic-foot-ulcer/</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://diafootcare.com/blog/diabetic-neuropathy-feet/</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://diafootcare.com/blog/diabetic-footwear/</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://diafootcare.com/blog/ingrown-toenail/</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://diafootcare.com/blog/fungal-toenails/</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://diafootcare.com/blog/corns-and-calluses/</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://diafootcare.com/blog/heel-pain-plantar-fasciitis/</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://diafootcare.com/blog/podiatrist-home-visit-medway/</loc><lastmod>2026-12-04</lastmod></url>
 </urlset>
